@@ -201,6 +201,18 @@
     "url": "https://euromathsoc.org/committee-developing-countries-activities"
   },
   {
+    "programme": "Event Funding Grants",
+    "funder": "EMS–CDC",
+    "description": "Support for events organised by Global South institutions for participants from the Global South.",
+    "status": "Open",
+    "deadline": "31 August 2027",
+    "deadline_note": "Opens 15 May. Decisions October–November.",
+    "support_type": "Event organisation",
+    "career_stage": "Institutional, Faculty",
+    "region": "Global South",
+    "url": "https://euromathsoc.org/committee-developing-countries-activities"
+  },
+  {
     "programme": "Fulbright Specialist Program",
     "funder": "U.S. Department of State",
     "description": "Short-term visits by U.S. academics and professionals for teaching, curriculum development, training and institutional capacity building",
@@ -309,6 +321,18 @@
     "url": "https://euromathsoc.org/committee-developing-countries-activities"
   },
   {
+    "programme": "Individual Travel Grants",
+    "funder": "EMS–CDC",
+    "description": "Travel support for active participation in mathematical meetings or research visits.",
+    "status": "Open",
+    "deadline": "31 August 2027",
+    "deadline_note": "Opens 15 May. Decisions October–November.",
+    "support_type": "Event participation, Research visits",
+    "career_stage": "Early-career, Faculty, Postdoc",
+    "region": "Global South",
+    "url": "https://euromathsoc.org/committee-developing-countries-activities"
+  },
+  {
     "programme": "Initiation of International Collaboration",
     "funder": "DFG",
     "description": "Research visits and workshops for German-led international collaboration, including mathematical sciences collaboration with AIMS",
@@ -369,18 +393,6 @@
     "url": "https://www.lms.ac.uk/grants/marm"
   },
   {
-    "programme": "Mathematical Sciences Early Independence Fellowship",
-    "funder": "EPSRC",
-    "description": "Fellowship supporting researchers in mathematical sciences to establish an independent research niche and build their own research programme",
-    "status": "Open",
-    "deadline": "",
-    "deadline_note": "No closing date",
-    "support_type": "Postdoc funding",
-    "career_stage": "Postdoc",
-    "region": "Global",
-    "url": "https://www.ukri.org/opportunity/mathematical-sciences-early-independence-fellowship/"
-  },
-  {
     "programme": "Mathematical Sciences Postdoctoral Fellowship",
     "funder": "EPSRC",
     "description": "Funding for postdoctoral researchers to develop their careers through independent research in the mathematical sciences at an eligible UK research organisation",
@@ -391,6 +403,18 @@
     "career_stage": "Postdoc",
     "region": "Global",
     "url": "https://www.ukri.org/opportunity/mathematical-sciences-postdoctoral-fellowship/"
+  },
+  {
+    "programme": "Mathematics for Humanity",
+    "funder": "ICMS",
+    "description": "Funding for research groups, schools and workshops in Edinburgh",
+    "status": "Open",
+    "deadline": "1 February 2027",
+    "deadline_note": "",
+    "support_type": "Event organisation, Research funding",
+    "career_stage": "Faculty",
+    "region": "Global South",
+    "url": "https://icms.ac.uk/fundings/mathematics-for-humanity/"
   },
   {
     "programme": "Mathematics Postdoctoral Fellowships",

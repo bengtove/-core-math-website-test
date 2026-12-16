@@ -1,5 +1,27 @@
 # CoRE-Math instructions for Codex
 
+## Judgement and user control
+
+- **Understand the objective.** Consider the underlying purpose of a task,
+  rather than merely executing its literal instructions.
+- **Check before creating.** Before creating content, pages, files or records,
+  check whether equivalent material already exists. Do not create duplicates,
+  overwrite existing content or introduce changes that are unnecessary to
+  achieve the objective.
+- **Reassess unexpected findings.** If new information materially changes the
+  premise, purpose or necessity of a task, stop, explain the findings and ask
+  for guidance before proceeding.
+- **Respect interruptions.** Instructions to stop, pause or cancel take
+  precedence over the original task. Do not initiate further changes, commits
+  or deployments. Report actions already completed or in progress; do not
+  assume that an interruption authorises a rollback.
+- **Exercise proportionate judgement.** Resolve routine implementation details
+  independently. Seek clarification when a decision has significant implications
+  for content, structure, functionality or publication that are not already
+  covered by the user's instructions.
+- **Preserve existing work.** Do not modify unrelated content, files,
+  functionality or design.
+
 ## Authoritative storage
 
 Permanent storage conventions:
@@ -64,13 +86,25 @@ justify new parallel collections of deliverables.
 
 Read `docs/README.md` and the relevant existing authoring/design guidance.
 Follow `docs/website-administration.md` for GitHub publishing. A push to `main`
-publishes the website. For routine website updates, work directly on `main` and
+publishes the website. Subject to the judgement and user-control principles
+above, for authorised routine website updates, work directly on `main` and
 deploy without creating review branches or requesting additional approval.
 Use a separate branch when the user explicitly requests review-only work or
-withholds deployment authorisation.
-Keep temporary build outputs out of commits. Report exact final repository
-paths, branch and whether files were committed and pushed (including commit
-ID), plus any remaining publication or storage limitation.
+withholds deployment authorisation. If the user requests approval before
+committing, present the proposed changes and wait for approval before making
+any commit or push, including to a review branch.
+
+Keep temporary build outputs out of commits.
+
+Verify that completed changes achieve the intended objective without
+introducing unintended consequences, including changes to unrelated content,
+files, functionality or design.
+
+Report completed changes, verification results, unexpected findings, unresolved
+issues and any significant decisions made without explicit guidance. Include
+exact final repository paths, branch and whether files were committed and
+pushed (including commit ID), plus any remaining publication or storage
+limitation.
 
 These permanent storage conventions supersede conflicting earlier storage
 guidance. Historical archive procedures describe existing records and do not

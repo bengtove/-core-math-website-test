@@ -1,4 +1,5 @@
 ---
+linkedin_id: 306e6e97-a257-4997-b921-79ac24102d31
 layout: post
 title: "NORHED III call for proposals now open"
 date: 2026-12-16

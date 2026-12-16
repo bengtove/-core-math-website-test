@@ -1,4 +1,5 @@
 ---
+linkedin_id: d05b8bfc-cfac-4559-9f14-f8521d5697e3
 layout: post
 title: "ARUA Early-Career Research Fellowships 2027 – Call for Applications"
 date: 2026-12-16

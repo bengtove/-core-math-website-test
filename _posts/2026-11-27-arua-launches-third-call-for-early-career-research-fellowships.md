@@ -3,7 +3,7 @@ linkedin_id: 03e92712-697c-43c3-b028-b749a492c6fc
 layout: post
 title: "ARUA launches third call for Early Career Research Fellowships"
 date: 2026-11-27 12:00:00 +0100
-category: "Opportunities"
+category: "News"
 linkedin: false
 card_excerpt: "ARUA invites applications for 40 six-month fellowships for early-career African researchers, starting in May or June 2027. Applications close on 15 February 2027."
 image: "/assets/images/news/arua-logo.png"
@@ -26,7 +26,11 @@ The programme offers 40 six-month fellowships for early-career African researche
 
 The fellowships, commencing in May or June 2027, provide opportunities for research, international collaboration and mentorship. At least 70% of the fellowships will be awarded to women.
 
-CoRE-Math encourages eligible early-career researchers in the mathematical sciences to apply.
+Applicants must be African nationals holding a PhD and be no older than 35, with certain age-limit exemptions for women. Applicants from non-ARUA member universities are also eligible.
+
+The fellowship provides a monthly stipend of USD 2,000, an accommodation allowance and travel support.
+
+CoRE-Math encourages eligible early-career researchers in the mathematical sciences, particularly women, to apply. Prospective applicants interested in conducting research within CoRE-Math are encouraged to contact potential hosts and research collaborators within the network.
 
 **Application deadline:** 15 February 2027.
 

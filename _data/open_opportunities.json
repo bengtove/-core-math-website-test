@@ -417,15 +417,16 @@
     "url": "https://icms.ac.uk/fundings/mathematics-for-humanity/"
   },
   {
-    "programme": "Mathematics Postdoctoral Fellowships",
-    "funder": "ICTP",
-    "description": "Postdoctoral research fellowships in mathematics at ICTP, with preference for researchers from developing countries",
+    "programme": "NORHED III",
+    "funder": "Norad",
+    "description": "Strengthens postgraduate education, research and institutional capacity through African–Norwegian university partnerships. Lead applicants must be public universities in Ethiopia, Ghana, Mozambique, Senegal or Tanzania.",
     "status": "Open",
-    "deadline": "13 December 2026",
-    "deadline_note": "",
-    "support_type": "Research funding",
-    "career_stage": "Postdoc",
-    "region": "Global South"
+    "deadline": "4 May 2027",
+    "deadline_note": "13:00 CEST",
+    "support_type": "Institutional capacity building",
+    "career_stage": "Institutional",
+    "region": "Sub-Saharan Africa",
+    "url": "https://www.norad.no/en/for-partners/guides-and-tools/calls-for-proposals2/2026/norhed-iii/"
   },
   {
     "programme": "Regular Associates",

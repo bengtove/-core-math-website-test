@@ -5,6 +5,13 @@ title: "NORHED III call for proposals now open"
 date: 2026-12-16
 category: "News"
 linkedin: false
+image: "/assets/images/news/norad-logo.png"
+image_type: "graphic"
+image_alt: "Norad – Norwegian Agency for Development Cooperation logo"
+image_credit: "Norad"
+image_source: "https://www.norad.no/globalassets/bilder/om-norad/logo/norad_hovedlogo-liggende_rgb.zip"
+image_permission: "Norad is the point of contact for this call. See https://www.norad.no/om-norad/kontakt/logo/utenlands-bruk-av-logo/"
+image_modification: "Official green RGB logo proportionally resized and centred on a white 16:9 canvas."
 card_excerpt: "Norad’s NORHED III call supports African-led university partnerships to strengthen higher education, research and institutional capacity in sub-Saharan Africa. Applications close on 4 May 2027."
 ---
 

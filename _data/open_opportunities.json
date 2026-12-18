@@ -500,6 +500,18 @@
     "url": "https://www.icms.org.uk/workshops"
   },
   {
+    "programme": "Scientific Calendar",
+    "funder": "ICTP",
+    "description": "Support for schools, workshops and conferences jointly organised with ICTP, at ICTP or external venues.",
+    "status": "Open",
+    "deadline": "28 February 2027",
+    "deadline_note": "Annual call for activities in the following calendar year",
+    "support_type": "Event organisation",
+    "career_stage": "Faculty",
+    "region": "Global",
+    "url": "https://www.ictp.it/home/propose-ictp-event"
+  },
+  {
     "programme": "Senior Associates",
     "funder": "ICTP",
     "description": "Funding for a six-year ICTP associateship, supporting repeated research visits by mathematicians aged 46–65",

@@ -1,4 +1,5 @@
 ---
+linkedin_id: b639acce-a518-4cb9-ad5f-6cde77fabc5a
 layout: post
 title: "Lake Victoria Living Lab: From concept to collaboration"
 date: 2026-12-22

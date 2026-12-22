@@ -333,16 +333,16 @@
     "url": "https://euromathsoc.org/committee-developing-countries-activities"
   },
   {
-    "programme": "Initiation of International Collaboration",
-    "funder": "DFG",
-    "description": "Research visits and workshops for German-led international collaboration, including mathematical sciences collaboration with AIMS",
-    "status": "Rolling",
-    "deadline": "",
-    "deadline_note": "Applications may be submitted at any time",
-    "support_type": "Event participation, Research collaboration, Research visits",
-    "career_stage": "Faculty",
+    "programme": "International Visitor Program",
+    "funder": "SMRI",
+    "description": "Research visits of 4–8 weeks to Australia. Up to AUD 1,400/week for accommodation, plus airfare and visa costs. Researchers in developing countries particularly encouraged. Australian host required.",
+    "status": "Open",
+    "deadline": "16 February 2027",
+    "deadline_note": "Two calls per year",
+    "support_type": "Research visits",
+    "career_stage": "Faculty, Postdoc",
     "region": "Global",
-    "url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/international-cooperation/initiation-international-collaboration"
+    "url": "https://mathematical-research-institute.sydney.edu.au/international-visitor-program"
   },
   {
     "programme": "Intra-Africa Academic Mobility Scheme",
@@ -369,18 +369,6 @@
     "url": "https://www.ictp.it/math/research-opportunities"
   },
   {
-    "programme": "Library Assistance Scheme",
-    "funder": "IMU–CDC",
-    "description": "Matching donations of mathematical materials with libraries in developing countries, with limited support for shipping costs",
-    "status": "Rolling",
-    "deadline": "",
-    "deadline_note": "Rolling applications",
-    "support_type": "Institutional capacity building",
-    "career_stage": "Institutional",
-    "region": "Global South",
-    "url": "https://www.mathunion.org/cdc/grants-institutions"
-  },
-  {
     "programme": "MARM Partnership Grants",
     "funder": "LMS",
     "description": "Funding for partnerships between UK/European and African mathematics departments to strengthen research, postgraduate training and collaboration",
@@ -391,18 +379,6 @@
     "career_stage": "Faculty",
     "region": "Africa",
     "url": "https://www.lms.ac.uk/grants/marm"
-  },
-  {
-    "programme": "Mathematical Sciences Postdoctoral Fellowship",
-    "funder": "EPSRC",
-    "description": "Funding for postdoctoral researchers to develop their careers through independent research in the mathematical sciences at an eligible UK research organisation",
-    "status": "Rolling",
-    "deadline": "",
-    "deadline_note": "Open with no closing date",
-    "support_type": "Postdoc funding",
-    "career_stage": "Postdoc",
-    "region": "Global",
-    "url": "https://www.ukri.org/opportunity/mathematical-sciences-postdoctoral-fellowship/"
   },
   {
     "programme": "Mathematics for Humanity",
@@ -463,18 +439,6 @@
     "career_stage": "PhD, Postdoc",
     "region": "Global South",
     "url": "https://www.daad.de/en"
-  },
-  {
-    "programme": "Research in Teams",
-    "funder": "Banff International Research Station",
-    "description": "Funding for small groups of researchers to collaborate intensively on a focused research project",
-    "status": "Rolling",
-    "deadline": "",
-    "deadline_note": "Proposals accepted on an ongoing basis",
-    "support_type": "Research collaboration",
-    "career_stage": "Faculty, Postdoc",
-    "region": "Global",
-    "url": "https://www.birs.ca/programs"
   },
   {
     "programme": "Research Programmes",
@@ -582,16 +546,5 @@
     "career_stage": "Early-career",
     "region": "Global South",
     "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards"
-  },
-  {
-    "programme": "Workshop Organisation",
-    "funder": "CIRM",
-    "description": "Funding for organising mathematical workshops at CIRM lasting 2–5 days with 3–50 participants",
-    "status": "Rolling",
-    "deadline": "",
-    "deadline_note": "Rolling applications",
-    "support_type": "Event organisation",
-    "career_stage": "Faculty",
-    "region": "Global"
   }
 ]

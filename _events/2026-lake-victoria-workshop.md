@@ -23,3 +23,5 @@ The Lake Victoria Workshop will bring together mathematical scientists, research
 The workshop will focus on identifying priority research questions, relevant data sources and opportunities for mathematical modelling and data integration. Particular attention will be given to defining a small number of concrete scientific problems that could form the basis of initial collaborative projects.
 
 The workshop is an important step in developing the Lake Victoria Living Lab initiative. Expected outcomes include agreement on initial research priorities, stronger partnerships and a roadmap for collaborative research and future funding applications.
+
+[Read the related news post]({{ '/news/2026/lake-victoria-living-lab-from-concept-to-collaboration/' | relative_url }}).

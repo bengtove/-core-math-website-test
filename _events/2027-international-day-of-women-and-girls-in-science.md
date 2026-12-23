@@ -1,7 +1,7 @@
 ---
 title: "International Day of Women and Girls in Science 2027"
 start_date: 2027-02-11
-location: "To be announced"
+location: "13:00–14:30 CET (UTC+1) · Online"
 type: outreach
 programme: women-in-math
 image: "/assets/images/events/women-girls-science-2027-masai-girl-maths-card.jpg"
@@ -17,11 +17,28 @@ image_caption_context: "illustrative photograph, 2013"
 image_caption_modification: "Cropped and resized"
 ---
 
-CoRE-Math will mark the International Day of Women and Girls in Science on 11 February 2027 with an event focusing on women in mathematics across its African and European network.
+CoRE-Math will mark the International Day of Women and Girls in Science on 11 February 2027 with an online meeting focusing on women in mathematics across its African and European network.
 
-The event will provide an opportunity to present activities undertaken by participating institutions and associated networks, discuss challenges and opportunities for women in mathematical research and education, and identify possible areas for further collaboration.
+The meeting will provide an opportunity to learn about existing networks for women in science and mathematics, discuss challenges and opportunities for women in mathematical research and education, and explore the aims and future activities of the CoRE-Math working group on women in mathematics.
 
-Further details about the programme and participation will be announced.
+## Tentative programme (UTC+1)
+
+| Time | Programme |
+| --- | --- |
+| 13:00–13:10 | Introduction by Barbara Brena (Uppsala University) and Diletta Martinelli (University of Amsterdam) |
+| 13:10–13:30 | Presentation by Betty Nannyonga (Makerere University) on the Eastern Africa Network for Women in Basic Sciences |
+| 13:30–13:50 | Presentation by Sarah Nakato (Kabale University) on the African Women in Algebra Network |
+| 13:50–14:30 | Open discussion moderated by Barbara Brena and Diletta Martinelli |
+
+The discussion will address the situation of women students and researchers across the CoRE-Math nodes, challenges and opportunities in pursuing academic careers, possible initiatives to support women in mathematics, and the role of CoRE-Math in promoting gender equality.
+
+## Participation and registration
+
+This first meeting is intended for women students and researchers at all African and European CoRE-Math nodes.
+
+Participants are invited to share their perspectives and suggestions through the registration form ahead of the meeting.
+
+**[Register for the meeting](https://docs.google.com/forms/d/e/1FAIpQLSc7J-dQ3-ooNhcJyAbFFimMZIFX8uLLwSk-BOYYI1utG4ShnA/viewform?usp=header)**
 
 <figure>
   <img src="{{ '/assets/images/events/women-girls-science-2027-masai-girl-maths.jpg' | relative_url }}" alt="{{ page.image_alt }}" width="1024" height="708" loading="lazy">

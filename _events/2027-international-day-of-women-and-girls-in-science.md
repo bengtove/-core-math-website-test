@@ -23,12 +23,20 @@ The meeting will provide an opportunity to learn about existing networks for wom
 
 ## Tentative programme (UTC+1)
 
+<style>
+#idwgs-2027-programme tr > :first-child {
+  min-width: 11ch;
+  white-space: nowrap;
+}
+</style>
+
 | Time | Programme |
 | --- | --- |
 | 13:00–13:10 | Introduction by Barbara Brena (Uppsala University) and Diletta Martinelli (University of Amsterdam) |
 | 13:10–13:30 | Presentation by Betty Nannyonga (Makerere University) on the Eastern Africa Network for Women in Basic Sciences |
 | 13:30–13:50 | Presentation by Sarah Nakato (Kabale University) on the African Women in Algebra Network |
 | 13:50–14:30 | Open discussion moderated by Barbara Brena and Diletta Martinelli |
+{: #idwgs-2027-programme }
 
 The discussion will address the situation of women students and researchers across the CoRE-Math nodes, challenges and opportunities in pursuing academic careers, possible initiatives to support women in mathematics, and the role of CoRE-Math in promoting gender equality.
 

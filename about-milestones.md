@@ -49,17 +49,17 @@ The milestones below trace CoRE-Math’s development from its establishment in 2
   <div class="news-archive-item">
     <dt>September 2024</dt>
     <dd>CoRE-Math designated an ARUA–The Guild Cluster of Research Excellence</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4, 8"><span class="milestone-area">4</span><span class="milestone-area">8</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>September 2024</dt>
     <dd>CoRE-Math launched at the First Africa–Europe CoRE Conference in Stellenbosch</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4, 8"><span class="milestone-area">4</span><span class="milestone-area">8</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>October 2024</dt>
     <dd>First <a href="{{ '/news/2024/kick-off-meeting-with-the-european-partners-in-uppsala/' | relative_url }}">in-person CoRE-Math meeting</a> held in Uppsala</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4, 8"><span class="milestone-area">4</span><span class="milestone-area">8</span></dd>
   </div>
 </dl>
 </section>
@@ -70,27 +70,27 @@ The milestones below trace CoRE-Math’s development from its establishment in 2
   <div class="news-archive-item">
     <dt>January 2025</dt>
     <dd>University of Vienna joins CoRE-Math</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4"><span class="milestone-area">4</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>January 2025</dt>
     <dd>First CoRE-Math website launched</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 6"><span class="milestone-area">6</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>May 2025</dt>
     <dd><a href="{{ '/programmes/core-math-fellowships/' | relative_url }}">CoRE-Math Fellowship Programme</a> established at Uppsala University</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 1, 2"><span class="milestone-area">1</span><span class="milestone-area">2</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>July 2025</dt>
     <dd><a href="{{ '/events/2025-eaump-ictp-real-harmonic-analysis/' | relative_url }}">First school</a> organised under the CoRE-Math umbrella</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 1, 2"><span class="milestone-area">1</span><span class="milestone-area">2</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>October 2025</dt>
     <dd>University of KwaZulu-Natal joins CoRE-Math</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4"><span class="milestone-area">4</span></dd>
   </div>
 </dl>
 </section>
@@ -101,47 +101,82 @@ The milestones below trace CoRE-Math’s development from its establishment in 2
   <div class="news-archive-item">
     <dt>February 2026</dt>
     <dd>ICMS funding awarded for mathematics-in-industry activities</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 3, 7"><span class="milestone-area">3</span><span class="milestone-area">7</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>April 2026</dt>
     <dd>CoRE-Math funding opportunities database launched</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 7"><span class="milestone-area">7</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>April 2026</dt>
     <dd>First ARUA Early Career Research Fellow begins fellowship at Makerere University</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 1"><span class="milestone-area">1</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>June 2026</dt>
     <dd>Stellenbosch University joins CoRE-Math</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4"><span class="milestone-area">4</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>June 2026</dt>
     <dd>CoRE-Math participates in the Second Africa–Europe CoRE Conference in Glasgow</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 4, 6"><span class="milestone-area">4</span><span class="milestone-area">6</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>June 2026</dt>
+    <dd><a href="{{ '/news/2026/mathematics-and-industry-meet-in-kampala/' | relative_url }}">Academia–industry Contact Workshop</a> held in Kampala</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 3"><span class="milestone-area">3</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>August 2026</dt>
     <dd><a href="{{ '/news/2026/african-nordic-conference/' | relative_url }}">Second African–Nordic Conference in Mathematics</a> (Math4SDG closing conference) held in Arusha, including a CoRE-Math meeting</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 1, 4, 8"><span class="milestone-area">1</span><span class="milestone-area">4</span><span class="milestone-area">8</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>August 2026</dt>
     <dd><a href="{{ '/events/2026-arithmetic-geometry-algorithms-addis-ababa/' | relative_url }}">Second CoRE-Math School</a> held in Addis Ababa</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 1, 2"><span class="milestone-area">1</span><span class="milestone-area">2</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>September 2026</dt>
     <dd>First CoRE-Math <a href="{{ '/events/2026-kampala-study-group-with-industry/' | relative_url }}">Study Group with Industry</a> held in Kampala</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 3"><span class="milestone-area">3</span></dd>
   </div>
   <div class="news-archive-item">
     <dt>October 2026</dt>
     <dd>New CoRE-Math website launched</dd>
-    <dd class="milestone-areas" aria-label="Strategic areas pending">–</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 6"><span class="milestone-area">6</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>October 2026</dt>
+    <dd><a href="{{ '/news/2026/four-core-math-fellowships-at-ukzn-for-2027/' | relative_url }}">CoRE-Math fellowship opportunities</a> at the University of KwaZulu-Natal advertised</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 1"><span class="milestone-area">1</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>November 2026</dt>
+    <dd><a href="{{ '/news/2026/students-tackle-industry-challenges-in-dar-es-salaam/' | relative_url }}">Modelling Week</a> held at the University of Dar es Salaam</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 2, 3"><span class="milestone-area">2</span><span class="milestone-area">3</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>November 2026</dt>
+    <dd>CoRE-Math LinkedIn page launched</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 6"><span class="milestone-area">6</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>December 2026</dt>
+    <dd><a href="{{ '/news/2026/students-tackle-industry-challenges-in-dar-es-salaam/' | relative_url }}">Study Group with Industry</a> held at the University of Dar es Salaam</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 3"><span class="milestone-area">3</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>December 2026</dt>
+    <dd>CoRE-Math funding applications database established</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 7, 8"><span class="milestone-area">7</span><span class="milestone-area">8</span></dd>
+  </div>
+  <div class="news-archive-item">
+    <dt>December 2026</dt>
+    <dd><a href="{{ '/news/2026/lake-victoria-living-lab-from-concept-to-collaboration/' | relative_url }}">Lake Victoria workshop</a> held in Entebbe in collaboration with the Lake Victoria Basin Commission</dd>
+    <dd class="milestone-areas" aria-label="Strategic areas 3, 4"><span class="milestone-area">3</span><span class="milestone-area">4</span></dd>
   </div>
 </dl>
 </section>

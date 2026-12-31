@@ -11,17 +11,17 @@ parent_context_label: About CoRE-Math
 The milestones below trace CoRE-Math’s development from its establishment in 2024 to an expanding Africa–Europe network of research, education and collaboration.
 
 <style>
-.milestone-legend{background:var(--content-surface);padding:14px 18px;font-size:.9rem}
-.milestone-legend a{font-weight:650}
+.milestone-legend{background:var(--content-surface);padding:14px 18px;font-size:var(--body-text-size)}
+.milestone-legend a{font-size:1.12em;font-weight:700}
 .milestone-key{display:grid;grid-template-rows:repeat(4,auto);grid-auto-flow:column;grid-template-columns:1fr 1fr;gap:7px 16px;margin-top:10px}
 .milestone-key div,.milestone-areas{display:flex;gap:8px;align-items:baseline}
-.milestone-area{display:inline-grid;place-items:center;min-width:1.4rem;height:1.4rem;border:1px solid #bacbd4;background:#edf3f5;color:var(--brand-blue-deep);border-radius:50%;font:600 13px/1 Arial}
-.milestones-year .news-archive-item{grid-template-columns:var(--chronology-date-width) minmax(0,1fr) 5rem}
-.milestone-areas{justify-content:flex-end;flex-wrap:wrap;gap:4px;color:var(--editorial-muted)}
+.milestone-area{display:inline-grid;place-items:center;box-sizing:border-box;flex:none;width:1.625rem;height:1.625rem;border:1px solid #bacbd4;background:#edf3f5;color:var(--brand-blue-deep);border-radius:50%;font:600 15px/1 Arial}
+.milestones-year .news-archive-item{grid-template-columns:var(--chronology-date-width) minmax(0,1fr) 6rem}
+.milestone-areas{justify-content:flex-end;flex-wrap:wrap;gap:.3125rem;color:var(--editorial-muted)}
 
 @media(max-width:820px){.milestone-key{grid-template-columns:1fr;grid-auto-flow:row}
 }
-@media(max-width:680px){.milestones-year .news-archive-item{grid-template-columns:1fr 5rem;gap:4px}
+@media(max-width:680px){.milestones-year .news-archive-item{grid-template-columns:1fr 6rem;gap:4px}
 .milestone-areas{grid-area:1/2}
 .milestones-year .news-archive-item dd:first-of-type{grid-column:1/-1}
 .milestones-year .news-archive-item dt{font-weight:600!important;font-size:15px}

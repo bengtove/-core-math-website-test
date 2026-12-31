@@ -15,9 +15,10 @@ The milestones below trace CoRE-Math’s development from its establishment in 2
 .milestone-legend a{font-size:1.12em;font-weight:700}
 .milestone-key{display:grid;grid-template-rows:repeat(4,auto);grid-auto-flow:column;grid-template-columns:1fr 1fr;gap:7px 16px;margin-top:10px}
 .milestone-key div,.milestone-areas{display:flex;gap:8px;align-items:baseline}
-.milestone-area{display:inline-grid;place-items:center;box-sizing:border-box;flex:none;width:1.625rem;height:1.625rem;border:1px solid #bacbd4;background:#edf3f5;color:var(--brand-blue-deep);border-radius:50%;font:600 15px/1 Arial}
+.milestone-area{color:var(--body-link);font-weight:500}
 .milestones-year .news-archive-item{grid-template-columns:var(--chronology-date-width) minmax(0,1fr) 6rem}
-.milestone-areas{justify-content:flex-end;flex-wrap:wrap;gap:.3125rem;color:var(--editorial-muted)}
+.milestone-areas{justify-content:flex-end;flex-wrap:wrap;gap:0;color:var(--editorial-muted)}
+.milestone-areas .milestone-area + .milestone-area::before{content:", ";white-space:pre}
 
 @media(max-width:820px){.milestone-key{grid-template-columns:1fr;grid-auto-flow:row}
 }

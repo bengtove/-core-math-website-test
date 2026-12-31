@@ -11,7 +11,7 @@ parent_context_label: About CoRE-Math
 The milestones below trace CoRE-Math’s development from its establishment in 2024 to an expanding Africa–Europe network of research, education and collaboration.
 
 <style>
-.milestone-legend{background:var(--content-surface);padding:14px 18px;font-size:var(--body-text-size)}
+.milestone-legend{margin:1rem 0;font-size:var(--body-text-size)}
 .milestone-legend a{font-size:1.12em;font-weight:700}
 .milestone-key{display:grid;grid-template-rows:repeat(4,auto);grid-auto-flow:column;grid-template-columns:1fr 1fr;gap:7px 16px;margin-top:10px}
 .milestone-key div,.milestone-areas{display:flex;gap:8px;align-items:baseline}
@@ -26,7 +26,6 @@ The milestones below trace CoRE-Math’s development from its establishment in 2
 .milestones-year .news-archive-item dd:first-of-type{grid-column:1/-1}
 .milestones-year .news-archive-item dt{font-weight:600!important;font-size:15px}
 .milestones-year h2{font-size:1.28em}
-.milestone-legend{padding:12px}
 }
 
 </style>

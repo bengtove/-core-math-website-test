@@ -37,7 +37,7 @@ parent_context_label: About CoRE-Math
   </div>
   <div class="news-archive-item">
     <dt>2. Postgraduate Education</dt>
-    <dd>Strengthen postgraduate education by connecting expertise, expanding mobility, and developing shared educational activities across the network.</dd>
+    <dd>Strengthen postgraduate education through collaborative PhD training, shared expertise, expanded mobility, and joint educational activities across the network.</dd>
   </div>
   <div class="news-archive-item">
     <dt>3. Mathematics for Industry &amp; Society</dt>
@@ -53,7 +53,7 @@ parent_context_label: About CoRE-Math
   </div>
   <div class="news-archive-item">
     <dt>6. Communication, Dissemination &amp; Visibility</dt>
-    <dd>Increase the visibility, recognition, and impact of CoRE-Math through strategic communication and dissemination.</dd>
+    <dd>Increase the visibility, recognition, and impact of CoRE-Math through strategic communication, scientific dissemination, and outreach to academia and wider society.</dd>
   </div>
   <div class="news-archive-item">
     <dt>7. Funding &amp; Resource Mobilisation</dt>
